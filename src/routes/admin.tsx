@@ -46,7 +46,6 @@ function AdminPage() {
                 tab === k ? "bg-gradient-gold text-ink font-semibold" : "text-muted-foreground hover:text-gold"
               }`}
             >
-              {/* @ts-expect-error icon */}
               <Icon size={16} /> {label as string}
             </button>
           ))}

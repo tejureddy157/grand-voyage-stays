@@ -74,7 +74,7 @@ function RoomDetail() {
           <div className="mt-10">
             <h2 className="font-display text-3xl">In your residence</h2>
             <ul className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-3">
-              {room.amenities.map((a) => (
+              {room.amenities.map((a: string) => (
                 <li key={a} className="flex items-center gap-3 rounded-xl glass px-4 py-3 text-sm">
                   <Check size={16} className="text-gold" /> {a}
                 </li>

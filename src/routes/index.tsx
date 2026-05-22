@@ -198,7 +198,6 @@ function Amenities() {
             [Sparkles, "Butler service"],
           ].map(([Icon, label]) => (
             <div key={label as string} className="glass flex items-center gap-3 rounded-2xl px-5 py-4">
-              {/* @ts-expect-error icon */}
               <Icon size={20} className="text-gold" />
               <span className="text-sm uppercase tracking-widest">{label as string}</span>
             </div>
