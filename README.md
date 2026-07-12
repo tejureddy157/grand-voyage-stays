@@ -1,240 +1,362 @@
 <div align="center">
 
-# GRAND VOYAGE STAYS
+# ✦ GRAND VOYAGE STAYS ✦
 
-### *Luxury Vacation Rentals • Curated Experiences • Timeless Hospitality*
+### *Luxury Hospitality • Timeless Elegance • Exceptional Experiences*
 
-<br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Cormorant+Garamond&weight=600&size=32&pause=2500&color=C89B3C&center=true&vCenter=true&width=900&lines=Stay+Beyond+Ordinary;Luxury+Living+Redefined;Every+Stay+Tells+a+Story"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Cinzel&weight=700&size=26&duration=3200&pause=1200&color=C9A86A&center=true&vCenter=true&width=950&lines=Experience+Luxury+Like+Never+Before;Exclusive+Resorts+%26+Premium+Stays;Designed+for+Modern+Travelers;Elegant+Architecture+%7C+Luxury+Experiences;Escape.+Relax.+Explore."/>
 
 <br>
 
-<p>
+<img src="https://img.shields.io/badge/Status-Live-8A6A3D?style=for-the-badge&labelColor=1B1B1B"/>
 
-<img src="https://img.shields.io/badge/Luxury-Hospitality-C89B3C?style=flat-square"/>
+<img src="https://img.shields.io/badge/Luxury%20Hospitality-Premium-C9A86A?style=for-the-badge&labelColor=1B1B1B"/>
 
-<img src="https://img.shields.io/badge/React-Frontend-1F2937?style=flat-square&logo=react"/>
+<img src="https://img.shields.io/badge/React-TypeScript-C9A86A?style=for-the-badge&logo=react&logoColor=white&labelColor=1B1B1B"/>
 
-<img src="https://img.shields.io/badge/TypeScript-Modern-1F2937?style=flat-square&logo=typescript"/>
+<img src="https://img.shields.io/badge/Vite-Modern-C9A86A?style=for-the-badge&logo=vite&logoColor=white&labelColor=1B1B1B"/>
 
-<img src="https://img.shields.io/badge/Vite-Fast-1F2937?style=flat-square&logo=vite"/>
+<br><br>
 
-<img src="https://img.shields.io/badge/Responsive-100%25-C89B3C?style=flat-square"/>
+### 🌐 Live Experience
 
-</p>
-
-### 🌐 Live Website
-
-**https://auria-luxury-stays.lovable.app**
-
----
-
-*"Where elegant design meets unforgettable stays."*
+### https://auria-luxury-stays.lovable.app/
 
 </div>
 
 ---
 
-# The Experience
+# ✦ The Experience
 
-Grand Voyage Stays is a luxury hospitality platform designed to showcase premium villas, boutique stays, and curated vacation experiences.
+**Grand Voyage Stays** isn't just another hotel website.
 
-Inspired by modern luxury brands, the website combines sophisticated aesthetics with intuitive navigation, creating a seamless journey from discovery to booking.
+It is a premium digital hospitality experience inspired by luxury resorts, modern architecture, and elegant travel destinations.
 
-Every interaction is crafted to evoke comfort, exclusivity, and trust.
+Every page has been designed to create the same feeling guests experience when entering a world-class resort—calm, sophisticated, immersive, and unforgettable.
+
+The design philosophy focuses on:
+
+🏛 Timeless Luxury
+
+🌅 Immersive Experiences
+
+✨ Minimal Elegance
+
+📱 Seamless Responsiveness
+
+⚡ Exceptional Performance
 
 ---
 
-# Design Language
+# ◈ Design Philosophy
 
+```text id="fp4uad"
+Luxury isn't created by adding more.
+
+Luxury is achieved by removing everything unnecessary.
+
+Elegant Typography
+↓
+
+Premium Colors
+↓
+
+Beautiful White Space
+↓
+
+Large Visual Storytelling
+↓
+
+Smooth Motion
+
+↓
+
+Memorable User Experience
 ```
-Warm Beige
-      │
-      ▼
-Elegant Gold
-      │
-      ▼
-Soft Cream
-      │
-      ▼
-Charcoal Typography
-      │
-      ▼
-Minimal Luxury
+
+---
+
+# ✨ Premium Features
+
+### 🏨 Luxury Landing Experience
+
+An immersive hero section designed to captivate visitors instantly.
+
+---
+
+### 🌍 Explore Destinations
+
+Beautiful destination sections showcasing premium stays and unforgettable experiences.
+
+---
+
+### 🛏 Premium Accommodation Showcase
+
+Elegant presentation of luxury rooms and exclusive properties.
+
+---
+
+### ✨ Modern UI Animations
+
+Subtle animations and transitions inspired by premium hospitality brands.
+
+---
+
+### 📱 Responsive Everywhere
+
+Perfect experience across
+
+• Desktop
+
+• Tablet
+
+• Mobile
+
+---
+
+### ⚡ High Performance
+
+Optimized assets and blazing-fast loading experience.
+
+---
+
+### 💎 Premium Visual Design
+
+Inspired by luxury hotel brands and high-end travel experiences.
+
+---
+
+# 🎨 Color Palette
+
+The website embraces a refined luxury palette inspired by premium hospitality.
+
+| Color           | Purpose              |
+| --------------- | -------------------- |
+| 🟤 Rich Gold    | Premium Highlights   |
+| ⚫ Deep Charcoal | Elegant Backgrounds  |
+| 🤍 Soft Ivory   | Clean Layout         |
+| 🟫 Warm Bronze  | Interactive Elements |
+| 🌾 Sand Beige   | Luxury Contrast      |
+
+---
+
+# 🛠 Technology Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,ts,vite,tailwind,nodejs,git,github,vscode"/>
+
+</div>
+
+| Frontend   | React + TypeScript |
+| ---------- | ------------------ |
+| Styling    | Tailwind CSS       |
+| Routing    | React Router       |
+| Build Tool | Vite               |
+| Deployment | Lovable            |
+
+---
+
+# 🏗 Architecture
+
+```text id="mlg20l"
+Visitor
+
+↓
+
+Luxury Landing
+
+↓
+
+Destination Discovery
+
+↓
+
+Accommodation Showcase
+
+↓
+
+Booking Experience
+
+↓
+
+Guest Inquiry
+
+↓
+
+Confirmation
 ```
 
-The visual identity is inspired by the elegant palette used throughout the website, combining warm neutrals with refined gold accents to create a calm, premium experience.
-
 ---
 
-# What You'll Discover
+# 📂 Project Structure
 
-### Curated Luxury Properties
-
-Handpicked accommodations designed for memorable experiences.
-
-### Beautiful Destination Pages
-
-Immersive visuals with detailed property information.
-
-### Premium Booking Experience
-
-Clean navigation that guides visitors naturally through the booking journey.
-
-### Mobile First
-
-Every screen is optimized for an elegant experience across all devices.
-
-### Refined User Interface
-
-Minimal layouts, generous spacing, premium typography, and subtle animations.
-
----
-
-# Technology
-
-| Layer         | Stack        |
-| ------------- | ------------ |
-| Frontend      | React        |
-| Language      | TypeScript   |
-| Build Tool    | Vite         |
-| Styling       | Tailwind CSS |
-| UI Components | shadcn/ui    |
-| Routing       | React Router |
-
----
-
-# Project Structure
-
-```text
+```text id="pjlwmk"
 grand-voyage-stays/
 
 ├── public/
+
 ├── src/
+
+│   ├── assets/
+
+│   ├── components/
+
+│   ├── pages/
+
+│   ├── sections/
+
+│   ├── hooks/
+
+│   ├── lib/
+
+│   └── styles/
+
 │
-├── assets/
-├── components/
-├── pages/
-├── layouts/
-├── hooks/
-├── lib/
-├── styles/
-│
-├── App.tsx
-├── main.tsx
-└── vite.config.ts
+
+├── package.json
+
+├── vite.config.ts
+
+└── README.md
 ```
 
 ---
 
-# Getting Started
+# 🚀 Installation
 
-Clone the repository
+Clone Repository
 
-```bash
+```bash id="4lm1dw"
 git clone https://github.com/tejureddy157/grand-voyage-stays.git
 ```
 
-Install dependencies
+Navigate
 
-```bash
+```bash id="hxof7d"
+cd grand-voyage-stays
+```
+
+Install Packages
+
+```bash id="yspx6u"
 npm install
 ```
 
-Run locally
+Run Development Server
 
-```bash
+```bash id="khv4rc"
 npm run dev
 ```
 
-Create production build
+Build Production
 
-```bash
+```bash id="j74jso"
 npm run build
 ```
 
 ---
 
-# User Journey
+# 🌟 Why This Project?
 
-```text
-Explore Luxury Stays
-          │
-          ▼
-Browse Destinations
-          │
-          ▼
-Discover Premium Properties
-          │
-          ▼
-View Amenities
-          │
-          ▼
-Choose Your Stay
-          │
-          ▼
-Contact / Book
+Unlike traditional hotel websites, this project emphasizes storytelling over simple navigation.
+
+Every interaction has been carefully designed to evoke feelings of luxury, exclusivity, and relaxation.
+
+The focus is on creating an emotional connection before encouraging guests to book their stay.
+
+---
+
+# 📸 Guest Journey
+
+```text id="pr5gkt"
+Discover
+
+↓
+
+Dream
+
+↓
+
+Explore
+
+↓
+
+Experience
+
+↓
+
+Relax
+
+↓
+
+Book
+
+↓
+
+Remember
 ```
 
 ---
 
-# Upcoming Features
+# 🌍 Future Vision
 
-• Online Reservations
+✨ Online Reservations
 
-• Secure Payments
+✨ Secure Payment Gateway
 
-• Guest Dashboard
+✨ AI Travel Assistant
 
-• Wishlist
+✨ Personalized Stay Recommendations
 
-• AI Travel Concierge
+✨ Guest Dashboard
 
-• Personalized Recommendations
+✨ Loyalty Program
 
-• WhatsApp Booking Assistant
+✨ Virtual Resort Tour
 
-• Property Management Portal
+✨ Multilingual Support
 
-• Owner Dashboard
-
----
-
-# Performance Goals
-
-✓ Elegant User Experience
-
-✓ Fast Loading
-
-✓ Mobile Responsive
-
-✓ Modern Architecture
-
-✓ SEO Optimized
-
-✓ Accessibility Focused
-
-✓ Scalable Components
+✨ Smart Concierge
 
 ---
 
-# Project Gallery
+# 📊 Development Insights
 
-> A modern hospitality website inspired by luxury travel brands, featuring immersive imagery, elegant typography, smooth transitions, and thoughtfully designed user experiences.
+<p align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tejureddy157&show_icons=true&theme=transparent&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=tejureddy157&theme=transparent&hide_border=true"/>
+
+</p>
 
 ---
 
-# Connect
+# 📈 Contribution Timeline
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=tejureddy157&theme=github-compact&hide_border=true"/>
+
+</p>
+
+---
+
+# 🤝 Connect
 
 <p align="center">
 
 <a href="https://github.com/tejureddy157">
-<img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github"/>
+
+<img src="https://img.shields.io/badge/GitHub-1B1B1B?style=for-the-badge&logo=github&logoColor=C9A86A"/>
+
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-C89B3C?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="https://linkedin.com">
+
+<img src="https://img.shields.io/badge/LinkedIn-1B1B1B?style=for-the-badge&logo=linkedin&logoColor=C9A86A"/>
+
 </a>
 
 </p>
@@ -243,10 +365,12 @@ Contact / Book
 
 <div align="center">
 
-## "Luxury is not about excess. It is about thoughtful experiences."
+## ✦ "Luxury is not about extravagance. It's about unforgettable experiences."
 
-Designed & Developed by **Tejureddy**
+### Crafted with precision, elegance, and passion.
 
-**Luxury • Comfort • Experience**
+### **Grand Voyage Stays**
+
+*Where Every Journey Begins with Luxury.*
 
 </div>
